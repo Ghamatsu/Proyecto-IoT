@@ -1,11 +1,11 @@
 # Proyecto-IoT
-Enlace proyecto Wokwi: https://wokwi.com/projects/472650925628854273
+Enlace proyecto Wokwi: 
 
-Anotación de Valores M y B de wokwi (13/08)
+Anotación de Valores M y B de wokwi (/)
 
-Ganancia M:0.9519
+Ganancia M:
 
-Offset B:-1.8936
+Offset B:
 
 Tolerancia Declarada:±0.5 °C (Considerada aceptable para las variaciones térmicas normales en nuestro entorno de simulación).
 
@@ -13,14 +13,6 @@ Criterio de Elección de N (Filtro):Valor de N en 10 ya que para este caso, cons
 
 Avances:
 
-Testeo de sensor y comienzo del ensamblaje del proyecto (20/08)
+(29/10) conexiones principales del proyecto
 
-Comienzo de conexiones, soldaduras y adición del buzzer (25/08)
-
-Mejora a las conexiones y adición de pantalla OLED (27/08)
-
-Adición de LED e inicio del modelo 3D para la carcasa del proyecto (01/09)
-
-Comienzo de impresión 3D de la carcasa (03/09)
-
-Armado con la carcasa lista (09/09)
+(03/11) recepción y modificación del código del proyecto más comienzo del ppt
